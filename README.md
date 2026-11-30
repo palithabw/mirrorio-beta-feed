@@ -4,4 +4,4 @@ Signed update manifest for the private Mirror I/O beta. The package is **ad-hoc/
 invited beta cohort only. Verify `manifest.json` with this repository's Ed25519 public key before use.
 
 - `manifest.json` + `manifest.json.sig` — signed feed metadata
-- `mirrorio-0.19.0.zip` — unsigned beta package
+- `mirrorio-0.20.0.zip` — unsigned beta package
